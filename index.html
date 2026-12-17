@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GESTURE - Welcome</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(120deg, #e0f2fe, #ede9fe);
+            min-height: 100vh;
+            color: #26324a;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+        }
+
+        nav h2 {
+            font-size: 28px;
+            color: #5145a8;
+            letter-spacing: 2px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #5145a8;
+            font-weight: bold;
+        }
+
+        .hero {
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .content {
+            max-width: 750px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: white;
+            color: #5145a8;
+            padding: 10px 20px;
+            border-radius: 30px;
+            margin-bottom: 25px;
+            font-size: 14px;
+        }
+
+        h1 {
+            font-size: 55px;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        h1 span {
+            color: #6554c0;
+        }
+
+        .description {
+            font-size: 18px;
+            line-height: 1.8;
+            color: #657087;
+            margin-bottom: 35px;
+        }
+
+        .start-btn {
+            display: inline-block;
+            background: #6554c0;
+            color: white;
+            padding: 16px 35px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-size: 17px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .start-btn:hover {
+            background: #49399d;
+            transform: translateY(-3px);
+        }
+
+        .login-text {
+            margin-top: 25px;
+            color: #657087;
+        }
+
+        .login-text a {
+            color: #6554c0;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #7c8497;
+            font-size: 13px;
+        }
+
+        @media(max-width: 600px) {
+            h1 {
+                font-size: 38px;
+            }
+            .description {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <h2>GESTURE.</h2>
+        <a href="login.html">Login</a>
+    </nav>
+
+    <section class="hero">
+
+        <div class="content">
+
+            <div class="tag">
+                Communication Without Barriers
+            </div>
+
+            <h1>
+                Every Gesture Has A
+                <span>Voice.</span>
+            </h1>
+
+            <p class="description">
+                Connecting deaf and hearing people through
+                meaningful communication.
+
+                Let's make conversations easier, inclusive
+                and accessible for everyone.
+            </p>
+
+            <a href="login.html" class="start-btn">
+                Start a Conversation →
+            </a>
+
+            <p class="login-text">
+                Already have an account?
+                <a href="login.html">Login here</a>
+            </p>
+
+        </div>
+
+    </section>
+
+    <footer>
+        © 2026 GESTURE | Making Communication Accessible
+    </footer>
+
+</body>
+</html>

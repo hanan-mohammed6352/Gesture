@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GESTURE - Login</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(120deg, #e0f2fe, #ede9fe);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .login-box {
+            background: white;
+            width: 380px;
+            max-width: 100%;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 35px rgba(60, 60, 120, 0.12);
+            text-align: center;
+        }
+
+        h1 {
+            color: #6554c0;
+            font-size: 32px;
+            letter-spacing: 2px;
+        }
+
+        .subtitle {
+            color: #7c8497;
+            margin-bottom: 30px;
+        }
+
+        input {
+            width: 100%;
+            padding: 14px;
+            margin-bottom: 18px;
+            border: 1px solid #ddd;
+            border-radius: 9px;
+            font-size: 15px;
+            outline: none;
+        }
+
+        input:focus {
+            border-color: #6554c0;
+        }
+
+        button {
+            width: 100%;
+            padding: 15px;
+            background: #6554c0;
+            color: white;
+            border: none;
+            border-radius: 9px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #49399d;
+        }
+
+        #error {
+            color: #e04444;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        .bottom {
+            margin-top: 25px;
+            color: #777;
+        }
+
+        a {
+            color: #6554c0;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="login-box">
+
+        <h1>GESTURE.</h1>
+
+        <p class="subtitle">
+            Welcome back! Let's start communicating.
+        </p>
+
+        <form onsubmit="return loginUser()">
+
+            <input
+                type="text"
+                id="username"
+                placeholder="Enter your username"
+            >
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Enter your password"
+            >
+
+            <p id="error"></p>
+
+            <button type="submit">
+                Login →
+            </button>
+
+        </form>
+
+        <p class="bottom">
+            Don't have an account?
+            <a href="signup.html">Sign Up</a>
+        </p>
+
+        <p class="bottom">
+            <a href="index.html">← Back to Home</a>
+        </p>
+
+    </div>
+
+    <script>
+
+        function loginUser() {
+
+            let username =
+                document.getElementById("username").value.trim();
+
+            let password =
+                document.getElementById("password").value.trim();
+
+            let error =
+                document.getElementById("error");
+
+            if (username === "" || password === "") {
+
+                error.innerHTML =
+                    "Please fill in all fields!";
+
+                return false;
+            }
+
+            window.location.href = "home.html";
+
+            return false;
+        }
+
+    </script>
+
+</body>
+</html>
